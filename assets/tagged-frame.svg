@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 216" role="img" aria-labelledby="title desc">
+  <title id="title">A marker outside the payload</title>
+  <desc id="desc">A frame with marker 2 and payload x₁ … xₙ is retagged to marker 7 and the same payload.</desc>
+  <rect width="560" height="216" rx="14" fill="#f4f8fc"/>
+  <g font-family="system-ui,sans-serif" font-size="19" fill="#163654">
+    <text x="38" y="34">Vec Nat (add1 n)</text>
+    <rect x="38" y="50" width="90" height="43" rx="5" fill="#ffd58a"/>
+    <rect x="132" y="50" width="320" height="43" rx="5" fill="#c7ecdc"/>
+    <text x="53" y="77">mark 2</text>
+    <text x="185" y="77">payload x₁ … xₙ</text>
+    <path d="M83 103v42m-6-7 6 7 6-7" fill="none" stroke="#355574" stroke-width="2"/>
+    <text x="108" y="130">retag 7</text>
+    <rect x="38" y="154" width="90" height="43" rx="5" fill="#ffd58a"/>
+    <rect x="132" y="154" width="320" height="43" rx="5" fill="#c7ecdc"/>
+    <text x="53" y="181">mark 7</text>
+    <text x="185" y="181">payload x₁ … xₙ</text>
+  </g>
+</svg>

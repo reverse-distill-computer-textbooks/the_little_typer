@@ -1,0 +1,107 @@
+[
+  {
+    "file": "start.md",
+    "title": "Start here",
+    "part": "Orientation"
+  },
+  {
+    "file": "chapters/01.md",
+    "title": "01 · The More Things Change, the More They Stay the Same",
+    "part": "Types and eliminators"
+  },
+  {
+    "file": "chapters/02.md",
+    "title": "02 · Doin’ What Comes Naturally",
+    "part": "Types and eliminators"
+  },
+  {
+    "file": "chapters/recess-1.md",
+    "title": "Recess: A Forkful of Pie",
+    "part": "Types and eliminators"
+  },
+  {
+    "file": "chapters/03.md",
+    "title": "03 · Eliminate All Natural Numbers!",
+    "part": "Types and eliminators"
+  },
+  {
+    "file": "chapters/04.md",
+    "title": "04 · Easy as Pie",
+    "part": "Types and eliminators"
+  },
+  {
+    "file": "chapters/05.md",
+    "title": "05 · Lists, Lists, and More Lists",
+    "part": "Types and eliminators"
+  },
+  {
+    "file": "chapters/06.md",
+    "title": "06 · Precisely How Many?",
+    "part": "Indices and induction"
+  },
+  {
+    "file": "chapters/07.md",
+    "title": "07 · It All Depends on the Motive",
+    "part": "Indices and induction"
+  },
+  {
+    "file": "chapters/recess-2.md",
+    "title": "Recess: One Piece at a Time",
+    "part": "Indices and induction"
+  },
+  {
+    "file": "chapters/08.md",
+    "title": "08 · Pick a Number, Any Number",
+    "part": "Indices and induction"
+  },
+  {
+    "file": "chapters/09.md",
+    "title": "09 · Double Your Money, Get Twice as Much",
+    "part": "Indices and induction"
+  },
+  {
+    "file": "chapters/10.md",
+    "title": "10 · It Also Depends on the List",
+    "part": "Indices and induction"
+  },
+  {
+    "file": "chapters/11.md",
+    "title": "11 · All Lists are Created Equal",
+    "part": "Indices and induction"
+  },
+  {
+    "file": "chapters/12.md",
+    "title": "12 · Even Numbers Can Be Odd",
+    "part": "Evidence and decisions"
+  },
+  {
+    "file": "chapters/13.md",
+    "title": "13 · Even Haf A Baker’s Dozen",
+    "part": "Evidence and decisions"
+  },
+  {
+    "file": "chapters/14.md",
+    "title": "14 · There’s Safety in Numbers",
+    "part": "Evidence and decisions"
+  },
+  {
+    "file": "chapters/15.md",
+    "title": "15 · Imagine That…",
+    "part": "Evidence and decisions"
+  },
+  {
+    "file": "chapters/16.md",
+    "title": "16 · If It’s All the Same to You",
+    "part": "Evidence and decisions"
+  },
+  {
+    "file": "chapters/appendix-a.md",
+    "title": "Appendix A: The Way Forward",
+    "part": "Appendices"
+  },
+  {
+    "file": "chapters/appendix-b.md",
+    "title": "Appendix B: Rules are Made to be Spoken",
+    "part": "Appendices"
+  }
+]
